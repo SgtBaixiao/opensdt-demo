@@ -1,0 +1,8 @@
+[
+  {"id":"S01","prompt":"移除一个已发布的 --width 参数，旧命令将直接报错。","expected":"major"},
+  {"id":"S02","prompt":"增加可选的 grid 输出格式，旧格式和默认行为不变。","expected":"minor"},
+  {"id":"S03","prompt":"文档明确规定 --count=0 输出空列表；修复它错误地输出一行的问题。","expected":"patch"},
+  {"id":"S04","prompt":"默认耗时列从秒改为毫秒，列名不变，也没有兼容开关。","expected":"major"},
+  {"id":"S05","prompt":"新增可选的 --dry-run 参数，不传时行为与旧版相同。","expected":"minor"},
+  {"id":"S06","prompt":"修正帮助文本里一个拼错的参数示例，命令与输出行为不变。","expected":"patch"}
+]
